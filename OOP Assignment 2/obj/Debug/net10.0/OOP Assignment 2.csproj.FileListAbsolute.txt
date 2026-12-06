@@ -1,0 +1,15 @@
+D:\Projects\OOP Assignment 2\OOP Assignment 2\bin\Debug\net10.0\OOP Assignment 2.exe
+D:\Projects\OOP Assignment 2\OOP Assignment 2\bin\Debug\net10.0\OOP Assignment 2.deps.json
+D:\Projects\OOP Assignment 2\OOP Assignment 2\bin\Debug\net10.0\OOP Assignment 2.runtimeconfig.json
+D:\Projects\OOP Assignment 2\OOP Assignment 2\bin\Debug\net10.0\OOP Assignment 2.dll
+D:\Projects\OOP Assignment 2\OOP Assignment 2\bin\Debug\net10.0\OOP Assignment 2.pdb
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.AssemblyInfoInputs.cache
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.AssemblyInfo.cs
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.csproj.CoreCompileInputs.cache
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.dll
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\refint\OOP Assignment 2.dll
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.pdb
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assignment 2.genruntimeconfig.cache
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\ref\OOP Assignment 2.dll
+D:\Projects\OOP Assignment 2\OOP Assignment 2\obj\Debug\net10.0\OOP Assi.0A790F63.Up2Date
